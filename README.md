@@ -1,61 +1,21 @@
-## 👋 Hi, I'm Cheshta Pathak  
-
-### 📊 Data Analyst | Analytics • SQL • Python • Power BI • Data Visualization  
-
-Data analyst with a strong foundation in **data analysis, visualization, and business insights**. Experienced in working with structured datasets to identify trends, support decision-making, and communicate insights through clear, impactful dashboards and reports.
+# 💫 About Me:
+# Hi, I'm Cheshta Pathak 👋<br>## Data Engineer | Azure & Databricks Specialist<br><br>I am a Data Engineer at **Capgemini** with 2 years of experience specializing in **Azure**, **Databricks**, and **dbt**. I focus on re-engineering manual processes into automated, cloud-native pipelines that prioritize scalability and data integrity.<br><br>### 🛠 Technical Ecosystem<br><br>| **Area** | **Technologies** |<br>| :--- | :--- |<br>| **Languages** | Python (PySpark, Pandas, NumPy), SQL (T-SQL, MySQL), Bash |<br>| **Cloud Platforms** | Azure (ADF, Databricks, Synapse, Microsoft Fabric), ADLS Gen2 |<br>| **Data Engineering** | dbt (Data Build Tool), Delta Lake, Medallion Architecture |<br>| **Governance/Ops** | Azure DevOps, CI/CD, Unity Catalog, Root Cause Analysis (RCA) |<br><br>---<br><br>### 🌟 Featured Engineering Project<br>#### [Spotify End-to-End Data Pipeline](https://github.com/cheshtapathak)<br>*Re-engineered the processing of nested JSON metadata to resolve high latency and data inconsistencies.*<br><br>* [cite_start]**Architecture**: Developed a **Medallion Architecture** using **Azure Data Factory** for ingestion and **Databricks (PySpark)** for transformation[cite: 28, 31].<br>* [cite_start]**Scale**: Automated the processing of **10,000+ daily records** into **Delta Lake**[cite: 31].<br>* [cite_start]**Optimization**: Reduced transformation time by **40%** using **dbt** for modular SQL modeling[cite: 32].<br>* [cite_start]**Reliability**: Enforced **99.9% data accuracy** through automated schema validation tests[cite: 32].<br><br>---<br><br>### 💼 Professional Impact at Capgemini<br>* [cite_start]**Automation**: Eliminated **12+ hours of manual effort/week** by automating extraction workflows using Python[cite: 8, 14].<br>* [cite_start]**Performance**: Optimized SQL query performance for large-scale datasets, decreasing dashboard latency by **20%**[cite: 8, 15].<br>* [cite_start]**Integration**: Reduced data silos and improved reporting consistency by **30%** through centralized integration layers[cite: 13].<br>* [cite_start]**Ops Excellence**: Maintained **100% data accuracy** and met strict SLAs by resolving production pipeline failures via RCA[cite: 18].<br><br>---<br><br>### 🏆 2026 Certifications<br>* [cite_start]**Microsoft Certified: Fabric Data Engineer Associate (DP-700)** [cite: 42]<br>* [cite_start]**Databricks Certified Data Engineer Associate** [cite: 38]<br>* [cite_start]**Microsoft Certified: Azure AI Fundamentals (AI-900)** [cite: 40]<br>* [cite_start]**AI for Organizational Leaders** (Microsoft & LinkedIn) [cite: 41]<br><br>---<br><br>### 📈 GitHub Statistics<br>![Cheshta's Stats](https://github-readme-stats.vercel.app/api?username=cheshtapathak&show_icons=true&theme=radical)<br>![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cheshtapathak&layout=compact&theme=radical)<br><br>
 
 
-## 🧠 Professional Summary  
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/cheshta-pathak-7375301ba/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cheshtapathak@gmail.com) 
 
-- 📈 Experience in **end-to-end data analysis**: data collection, cleaning, analysis, and visualization  
-- 🔍 Strong problem-solving skills with a focus on **business and operational insights**  
-- 📊 Adept at translating complex data into **actionable recommendations**  
-- 🤝 Comfortable working with **cross-functional stakeholders**  
-- 🚀 Continuously improving technical and analytical capabilities  
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=cheshtapathak&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=cheshtapathak&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=cheshtapathak&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=cheshtapathak&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-## 💻 Technical Skills  
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=cheshtapathak&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-### Programming & Data Analysis  
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn  
-- **SQL:** Joins, Subqueries, CTEs, Window Functions  
-- **R:** Statistical analysis (basic)
-
-### Business Intelligence & Visualization  
-- **Power BI:** DAX basics, interactive dashboards, KPI tracking  
-- **Tableau:** Data storytelling and performance reporting  
-
-### Data Handling & Analytics  
-- **Excel:** Advanced formulas, Pivot Tables, dashboards  
-- **Statistical Analysis:** Hypothesis testing, descriptive statistics  
-- **Data Modeling:** Basic predictive and trend analysis  
-
-
-## 📂 Selected Projects  
-
-- **Exploratory Data Analysis (EDA):** Identified trends, anomalies, and key drivers from real-world datasets  
-- **Data Cleaning & Transformation:** Built reliable datasets by handling missing values, outliers, and inconsistencies  
-- **Dashboard Development:** Designed executive-level dashboards to monitor KPIs and performance metrics  
-- **Predictive Analysis (Basic):** Applied regression and trend models for forecasting and planning  
-
-
-## 🔹 What I Work On  
-
-- Building clean, reliable datasets for analysis  
-- Developing dashboards for performance tracking and insights  
-- Exploring trends, patterns, and drivers behind business metrics  
-- Improving data quality, efficiency, and reporting clarity  
-
-
-## 📬 Connect  
-
-- 🔗 LinkedIn: https://www.linkedin.com/in/cheshta-pathak-7375301ba/  
-- 🌐 Portfolio: https://cheshtapathak-xqyyx3h.gamma.site/
-- 📧 Email: cheshtapathak@gmail.com 
-
-
-## 📊 GitHub Analytics  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cheshtapathak&show_icons=true&theme=graywhite)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cheshtapathak&layout=compact&theme=graywhite)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
